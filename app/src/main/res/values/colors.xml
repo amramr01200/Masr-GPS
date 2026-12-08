@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold">#D4AF37</color>
+    <color name="gold_dark">#B8872B</color>
+    <color name="silver">#D7D9DD</color>
+    <color name="silver_light">#F2F3F5</color>
+    <color name="charcoal">#2E2E2E</color>
+    <color name="app_background">#FAF8F0</color>
+</resources>
